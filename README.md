@@ -1,7 +1,7 @@
 # chimera-toolchanger
 A tool changing system for Klipper based printers.
 
-<img src="images/toolchanger.jpeg" alt="Chimera" width="300">
+<img src="images/6tools.jpeg" alt="Chimera" width="600">
 
 ### Current State
 pre-Alpha/Alpha
