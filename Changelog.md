@@ -1,4 +1,7 @@
 # Changelog
+* V0.4.0
+  * Added a new toolcover and dock to for reliable docking using z motion on floating gantry machines New vertical dock leverages 3 screws to avoid umbilical rotating tool out of position.
+  * New 3010 fan duct interferes less if docked tool sags a bit.
 * V0.3.1
   * Added a toolhead plate and spacer option for the standard lightweight carriage and the voron chariot
 * V0.3.0

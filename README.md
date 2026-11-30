@@ -17,6 +17,7 @@ but it does work....
 | <img src="images/sample-prints/dragon-1.jpeg" alt="dragon 1" height="200"> | <img src="images/sample-prints/dragon-2.jpeg" alt="dragon 2" height="200"> |
 | <img src="images/sample-prints/panda-in-progress.jpeg" alt="in progress" height="200"> | <img src="images/sample-prints/panda.jpeg" alt="panda" height="200"> |
 | <img src="images/sample-prints/multicolor-1.jpeg" alt="dragon 1" height="200"> | <img src="images/sample-prints/tpu_print.jpg" alt="tpu and pla print" height="200"> |
+| <img src="images/sample-prints/pegasus.jpeg" alt="dragon 1" height="200"> | <img src="images/sample-prints/Firetruck.jpeg" alt="tpu and pla print" height="200"> |
 
 [Timelapse (4x speed)](https://youtube.com/shorts/eu6byF03On0?feature=share)
 
