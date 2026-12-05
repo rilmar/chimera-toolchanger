@@ -1,4 +1,7 @@
 # chimera-toolchanger
+
+<img src="images/Toolhead.jpeg" alt="Chimera" width="200">
+
 A tool changing system for Klipper based printers.
 
 <img src="images/6tools.jpeg" alt="Chimera" width="600">
@@ -88,13 +91,13 @@ This is incomplete and will be formalized later. I just wanted to call out a few
     * [amazon](https://www.amazon.com/uxcell-Stainless-Chamfered-Support-Elements/dp/B0FBRKT4RL/ref=sr_1_8?crid=1AL61681YVNDI&dib=eyJ2IjoiMSJ9.V8MEiZ9BOPZm-nchvICEDJk8DrG1bya2DHEcvOpMBwl5XLndpX9eXZ0njNhFO9nWBy3444o5V-w52AKfFjMwPVvcKf1d_3Dfh2ALsxsdCeDXH3-InDxS2KaT3yH8wUNcgwD89prV_T3-yyCSvzwgyT6Zyaprxv3TiKxdgcTrb-b7d8s9-_7wnJXpe1eLKoqJJNPzU7shNxwpaoyEa8j8AKRCd2ai5OJamPz1srhkNmc.eIAhkc0L6HNptNTIK_D2SciyyWexrbIX8f7pkO10R9g&dib_tag=se&keywords=4mm+round+pins+6mm&qid=1793592934&sprefix=4mm+round+pins+6%2Caps%2C340&sr=8-8)
     * [aliexpress](https://www.aliexpress.us/item/3256807253015720.html?spm=a2g0o.order_detail.order_detail_item.7.1749126ad62KAo&gatewayAdapt=glo2usa)
     * inserting these might be easier having a 4mm drill bit on hand or any 4mm pin to ream out the hole. I also used a 4mm pin with a bushing to hold the pin and push on it to insert.
-* 2x10mm pins - 6
-* 3x6mm round magnets (n52 preferred) - 6 for toolhead, 6 more per tool, 1 more per dock
+* 2mm diameter x 10mm length pins - 6
+* 6mm diameter x 3mm thick round magnets (n52 preferred) - 7 for each toolhead, 6 more per tool, 1 more per dock
 * HGX V2 gears - 1 per tool
 * X1 style hotend - 1 per tool
-* 17 tooth motor gear (bondtech)
+* 17 tooth motor gear (bondtech) - hardened steel has been tested but bras should be just fine
 * Nema 14 motor with a 5mm shaft
-* PG7 cable gland (used in toolboard mount)
+* PG7 cable gland (used in optional toolboard mount)
 * Various M3 bolts
 * M3 countersunk 10mm bolts for docking points - 2 per toolhead
 * 2 3010 blower fans for cooling
@@ -109,15 +112,15 @@ The cad will be provided to reference for assembly. I recommend placing the magn
 Also inserting the round head pin can be tedious but is made easier with a 4mm drill bit or a 4mm pin to ream out the hole. Additionally I've been using a 4mm pin and bushing to make an insertion tool to hold and push on the rounded pin.
 
 ## Electronics
-TODO
-
-I'll probably wait on this section until I have my hands on a proper breakout board like the [Hydra](https://pulsar-3d.com/products/hydra)
+TBD
 
 Please note: If there's a Y endstop mounted on the motor, the included toolboard mount may interfere with the raised bumper on the gantry to actuate the switch. I fixed this initially by cutting the actuator in half and mounting it only on the outside screw. A new bumper will be included in the files.
 
 I'm using a jst 6 pin connector and extension for wiring at the toolhead.
 
 <img src="images/wiring-tool.jpeg" alt="wiring in the tool" height="200">
+
+I have designed a mounting solution for a Hydra board on the rear of a Voron machine [here](https://github.com/rilmar/Pyle)
 
 
 ## Other Notes
