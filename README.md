@@ -56,7 +56,7 @@ Testing the mechanism has shown promise and I'm beefing up the system to verify 
 
 ## Toolhead
 
-The toolhead carries the part fans and extruder motor in addition to a tool detection sensor. The motor requires a 5mm shaft for a bond tech-style 17 tooth motor gear that was part of the BMG gear sets before the smaller nema 14 motors with an integrated gear became common. The part cooling fans were designed to be modular and prioritized footprint over capability to try and keep the size of tools minimal. For this reason 3010 blower fans were originally used. The LDO fans meant for the jabberwocky project provide high static pressure and perform well here. 4010 and CPAP options are now also available. The Maxwell coupling side on the toolhead uses 6 2x10mm pins and an additional 6 6x3mm round magnets. The detection sensor uses a standard microswith (with metal lever) in the toolhead and locked in place with 2 m2x10 self tapping screw
+The toolhead carries the part fans and extruder motor in addition to a tool detection sensor. The motor requires a 5mm shaft for a bond tech-style 17 tooth motor gear that was part of the BMG gear sets before the smaller nema 14 motors with an integrated gear became common. The part cooling fans were designed to be modular and prioritized footprint over capability to try and keep the size of tools minimal. For this reason 3010 blower fans were originally used. The LDO fans meant for the jabberwocky project provide high static pressure and perform well here. 4010 and CPAP options are now also available. The Maxwell coupling side on the toolhead uses 6 2x6mm pins and an additional 6 6x3mm round magnets. The detection sensor uses a standard microswith (with metal lever) in the toolhead and locked in place with 2 m2x10 self tapping screw
 
 The toolhead is designed around the xol carriage though adapting to a standard stealth burner carriage shouldn't be difficult. Testing has been conducted with the standard xol cartographer probe mount though any options that work with xol should work.
 
@@ -85,29 +85,33 @@ Notes:
 * The dock will eventually incorporate a switch to detect which tools are present and be able to initialize to any tool.
 
 ## BOM
-This is incomplete and will be formalized later. I just wanted to call out a few more unique parts.
+Full hardware lists per tool and per toolhead are in the [assembly guide](./Assembly/README.md#2-hardware). The more unique parts are called out here.
 
 * 4mm diameter x 6mm length rounded pins - 3 per tool
     * [amazon](https://www.amazon.com/uxcell-Stainless-Chamfered-Support-Elements/dp/B0FBRKT4RL/ref=sr_1_8?crid=1AL61681YVNDI&dib=eyJ2IjoiMSJ9.V8MEiZ9BOPZm-nchvICEDJk8DrG1bya2DHEcvOpMBwl5XLndpX9eXZ0njNhFO9nWBy3444o5V-w52AKfFjMwPVvcKf1d_3Dfh2ALsxsdCeDXH3-InDxS2KaT3yH8wUNcgwD89prV_T3-yyCSvzwgyT6Zyaprxv3TiKxdgcTrb-b7d8s9-_7wnJXpe1eLKoqJJNPzU7shNxwpaoyEa8j8AKRCd2ai5OJamPz1srhkNmc.eIAhkc0L6HNptNTIK_D2SciyyWexrbIX8f7pkO10R9g&dib_tag=se&keywords=4mm+round+pins+6mm&qid=1793592934&sprefix=4mm+round+pins+6%2Caps%2C340&sr=8-8)
     * [aliexpress](https://www.aliexpress.us/item/3256807253015720.html?spm=a2g0o.order_detail.order_detail_item.7.1749126ad62KAo&gatewayAdapt=glo2usa)
     * inserting these might be easier having a 4mm drill bit on hand or any 4mm pin to ream out the hole. I also used a 4mm pin with a bushing to hold the pin and push on it to insert.
-* 2mm diameter x 10mm length pins - 6
-* 6mm diameter x 3mm thick round magnets (n52 preferred) - 7 for each toolhead, 6 more per tool, 1 more per dock
+* 2mm diameter x 6mm length pins - 6
+* 6mm diameter x 3mm thick round magnets (n52 preferred) - 6 for each toolhead, 7 more per tool, 1 more per dock
 * HGX V2 gears - 1 per tool
 * X1 style hotend - 1 per tool
 * 17 tooth motor gear (bondtech) - hardened steel has been tested but bras should be just fine
 * Nema 14 motor with a 5mm shaft
 * PG7 cable gland (used in optional toolboard mount)
 * Various M3 bolts
-* M3 countersunk 10mm bolts for docking points - 2 per toolhead
+* M3 countersunk 10mm bolts for docking points - 3 per tool
 * 2 3010 blower fans for cooling
 * standoffs for toolboard mounting - I'm using 21mm currently
 
 
 ## Assembly
-TODO
+**[Step by step assembly guide](./Assembly/README.md)**
 
-The cad will be provided to reference for assembly. I recommend placing the magnets in alternating polarity to provide the strongest connection and alignment forces. 
+| 4010 fans | 3010 fans | CPAP |
+| --- | --- | --- |
+| <img src="images/assembly/preview-4010.png" alt="Chimera 4010" width="280"> | <img src="images/assembly/preview-3010.png" alt="Chimera 3010" width="280"> | <img src="images/assembly/preview-cpap.png" alt="Chimera cpap" width="280"> |
+
+The top, bottom and side coupling magnets share one polarity and the two in the middle of the vertical line are reversed, which helps align the tool. See the [magnet diagram](./Assembly/README.md#magnet-polarity). 
 
 Also inserting the round head pin can be tedious but is made easier with a 4mm drill bit or a 4mm pin to ream out the hole. Additionally I've been using a 4mm pin and bushing to make an insertion tool to hold and push on the rounded pin.
 
